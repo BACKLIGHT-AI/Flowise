@@ -58,7 +58,7 @@
         "langsmith": "0.0.53",
         "linkifyjs": "^4.1.1",
         "llmonitor": "^0.5.5",
-        "mammoth": "^1.5.1",
+        "mammoth": "^1.12.3",
         "moment": "^2.29.3",
         "mongodb": "^6.2.0",
         "mysql2": "^3.5.1",
